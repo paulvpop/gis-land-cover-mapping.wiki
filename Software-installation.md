@@ -1,30 +1,30 @@
-**Installation of QGIS**
+1. **Installation of QGIS**
 
 Refer to the [instructions here][1].
 <br><br>
 
-**Installation of R**
+2. **Installation of R**
 
 Refer to the [instructions here][2].
 <br><br>
 
-**Installation of R Studio**
+3. **Installation of R Studio**
 
 Refer to the [instructions here][3].
 <br><br>
 
-**Installation of Google Earth Pro**
+4. **Installation of Google Earth Pro**
 
 Refer to the [instructions here][4] for Linux and [here][5] for Windows and Mac.
 <br><br>
 
-**Installation of platforms for containerised applications**
+5. **Installation of platforms for containerised applications**
 
 FORCE can be installed as a containerised application i.e. applications for which all its dependencies are contained within a container, including the application itself. This helps avoid the download of many dependencies individually. It's easy to use Docker in Linux system, especially Ubuntu and Podman in Windows according to my experience. But both can work in both operating systems (OS). You just need to make one of the platforms work with one of the OS.
 
 <br>
 
-*Docker (use this for Linux)*
+5.1 *Docker (use this for Linux)*
 
 Docker is a platform for running containerised applications. The installation process is as follows:
 
@@ -40,7 +40,7 @@ docker 28.1.1+1 from Canonical✓ installed`
 ```
 <br>
 
-*Podman and Windows Subsystem for Linux 2 (use this for Windows)*
+5.2 *Podman and Windows Subsystem for Linux 2 (use this for Windows)*
 
 Windows Subsystem for Linux 2 (WSLv2) is needed for running podman, a platform for containerised applications. WSL2 is used to virtually run Linux kernel within a Windows operating system. 
 
@@ -265,7 +265,7 @@ Machine "podman-machine-default" started successfully
 ```
 <br>
 
-**Installation of FORCE**
+6. **Installation of FORCE**
 
 Using podman:
 
@@ -310,8 +310,14 @@ cab095b42bc2: Pull complete
 Digest: sha256:25866b7beaaa2abdba03028002139f309abd343790db1cb93c321894ffebf049
 Status: Downloaded newer image for davidfrantz/force:latest
 docker.io/davidfrantz/force:latest
-```
 
+<br>
+```
+7. **Installation of CDSE downloader**
+
+`podman pull vudongpham/cdse-s2:latest`
+
+Documentation can be [found here][11]. 
 
   [1]: https://qgis.org/resources/installation-guide/
   [2]: https://cran.rstudio.com/
@@ -323,3 +329,4 @@ docker.io/davidfrantz/force:latest
   [8]: https://learn.microsoft.com/en-us/answers/questions/1336873/how-to-solve-wsl-service-createinstance-createvm-h
   [9]: https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/system-requirements-for-hyper-v-on-windows?pivots=windows#:~:text=on%20Windows%20Server.-,General%20requirements,the%20processor%20must%20have%20SLAT
   [10]: https://force-eo.readthedocs.io/en/latest/setup/docker.html
+  [11]: https://github.com/vudongpham/CDSE_Sentinel2_downloader
